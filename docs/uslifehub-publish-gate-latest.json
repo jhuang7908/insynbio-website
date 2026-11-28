@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-28",
   "timezone": "America/New_York",
   "publish_allowed": true,
   "failures": [],
   "subscribe_errors": [],
   "image_problems": [],
   "items_kept": 142,
-  "public": 131,
+  "public": 126,
   "hidden": [
     {
       "id": "live_004",
@@ -59,9 +59,34 @@
       "end": "2026-11-26"
     },
     {
+      "id": "live_008",
+      "title_zh": "Tastes of Chinatown Tour $89 w/ BBQ (Guided by Local Chinese)",
+      "end": "2026-11-27"
+    },
+    {
+      "id": "live_009",
+      "title_zh": "Tastes of Chinatown Tour w/ Dim Sum $89 (Guided by Local Chinese)-Sm Group",
+      "end": "2026-11-27"
+    },
+    {
+      "id": "live_010",
+      "title_zh": "The Original Southeast Asian & Chinese Food Tour™ $105 - Small Group",
+      "end": "2026-11-27"
+    },
+    {
       "id": "live_019",
       "title_zh": "CANCELED: Dance Fitness Thursdays",
       "end": "2026-11-26"
+    },
+    {
+      "id": "live_020",
+      "title_zh": "Old Stone House: Open Hours",
+      "end": "2026-11-27"
+    },
+    {
+      "id": "live_021",
+      "title_zh": "Proximity Exhibition",
+      "end": "2026-11-27"
     }
   ],
   "deleted_expired": [],
@@ -121,6 +146,21 @@
       "reason": "already_listed"
     },
     {
+      "url": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
+      "title_zh": "Festival of Lights: Santa in the Park",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/2026/12/05/family-art-project-weathering-a-storm",
+      "title_zh": "Family Art Project: Weathering a Storm",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-baisley-pond-park",
+      "title_zh": "NYRR Open Run: Baisley Pond Park",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
       "url": "https://www.nycgovparks.org/events/2026/12/03/canceled-dance-fitness-thursdays",
       "title_zh": "CANCELED: Dance Fitness Thursdays",
       "reason": "unverified:bot_shell_or_block_page"
@@ -133,21 +173,6 @@
     {
       "url": "https://www.nycgovparks.org/events/2026/11/29/nyrr-open-run-cunningham-park",
       "title_zh": "NYRR Open Run: Cunningham Park",
-      "reason": "already_listed"
-    },
-    {
-      "url": "https://www.nycgovparks.org/events/2026/11/28/family-art-project-grateful-for-trees-canvas-bags",
-      "title_zh": "Family Art Project: Grateful for Trees Canvas Bags",
-      "reason": "already_listed"
-    },
-    {
-      "url": "https://www.nycgovparks.org/events/2026/11/28/nyrr-open-run-baisley-pond-park",
-      "title_zh": "NYRR Open Run: Baisley Pond Park",
-      "reason": "already_listed"
-    },
-    {
-      "url": "https://www.nycgovparks.org/events/2026/11/28/nyrr-open-run-crocheron-park",
-      "title_zh": "NYRR Open Run: Crocheron Park",
       "reason": "already_listed"
     },
     {
@@ -442,9 +467,9 @@
     }
   ],
   "link_check": {
-    "checked": 134,
-    "verified": 54,
-    "unverified": 80,
+    "checked": 132,
+    "verified": 50,
+    "unverified": 82,
     "invalid": 0,
     "rows": [
       {
@@ -492,8 +517,8 @@
         "url": "https://www.cmpny.org/news/events/classes/category/SYEP",
         "finalUrl": "https://www.cmpny.org/news/events/classes/category/SYEP",
         "title_zh": "2026 年夏季青少年就业计划（SYEP）现已开放申请！（截止日期为3月13日）",
-        "state": "verified",
-        "reason": "matched:syep,open"
+        "state": "unverified",
+        "reason": "single_token"
       },
       {
         "id": "live_040",
@@ -1021,7 +1046,7 @@
         "finalUrl": "https://www.sapaweb.org/",
         "title_zh": "SAPA 美中药协 — 官网通告与活动",
         "state": "unverified",
-        "reason": "content_not_confirmed"
+        "reason": "bot_shell_or_block_page"
       },
       {
         "id": "live_116",
@@ -1053,7 +1078,7 @@
         "finalUrl": "https://www.aafe.org/",
         "title_zh": "AAFE 亚美权益促进会 — 社区与小企业服务",
         "state": "verified",
-        "reason": "matched:asian,americans,equality"
+        "reason": "matched:aafe,asian,americans,equality"
       },
       {
         "id": "live_120",
@@ -1085,7 +1110,7 @@
         "finalUrl": "https://www.nycaba.org/",
         "title_zh": "NYCABA 纽约华人银行家协会（专业协会 501c6）",
         "state": "unverified",
-        "reason": "content_not_confirmed"
+        "reason": "bot_shell_or_block_page"
       },
       {
         "id": "live_124",
@@ -1117,7 +1142,7 @@
         "finalUrl": "https://www.cbany.org/",
         "title_zh": "美国纽约华人总商会 (CBANY)",
         "state": "unverified",
-        "reason": "single_token"
+        "reason": "content_not_confirmed"
       },
       {
         "id": "live_128",
@@ -1157,7 +1182,7 @@
         "finalUrl": "https://carsa2012.org/",
         "title_zh": "CARSA 美国华人餐饮业协会",
         "state": "unverified",
-        "reason": "single_token"
+        "reason": "content_not_confirmed"
       },
       {
         "id": "live_133",
@@ -1268,8 +1293,8 @@
         "url": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "finalUrl": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "title_zh": "哈佛高中生暑期预科 2027（本校）",
-        "state": "verified",
-        "reason": "matched:harvard,college"
+        "state": "unverified",
+        "reason": "year_conflict"
       },
       {
         "id": "camp_yale_yygs_2027",
@@ -1348,8 +1373,8 @@
         "url": "https://www.kingsborough.edu/ce/esl.html",
         "finalUrl": "https://www.kingsborough.edu/ce/esl.html",
         "title_zh": "English as a Second Language (ESL)",
-        "state": "unverified",
-        "reason": "timeout"
+        "state": "verified",
+        "reason": "matched:english,second,language"
       },
       {
         "id": "live_003",
@@ -1366,30 +1391,6 @@
         "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
         "state": "unverified",
         "reason": "bot_shell_or_block_page"
-      },
-      {
-        "id": "live_008",
-        "url": "https://www.eventbrite.com/e/tastes-of-chinatown-tour-89-w-bbq-guided-by-local-chinese-tickets-1986391436258",
-        "finalUrl": "https://www.eventbrite.com/e/tastes-of-chinatown-tour-89-w-bbq-guided-by-local-chinese-tickets-1986391436258",
-        "title_zh": "Tastes of Chinatown Tour $89 w/ BBQ (Guided by Local Chinese)",
-        "state": "verified",
-        "reason": "matched:tastes,chinatown,tour,guided"
-      },
-      {
-        "id": "live_009",
-        "url": "https://www.eventbrite.com/e/tastes-of-chinatown-tour-w-dim-sum-89-guided-by-local-chinese-sm-group-tickets-1986391685002",
-        "finalUrl": "https://www.eventbrite.com/e/tastes-of-chinatown-tour-w-dim-sum-89-guided-by-local-chinese-sm-group-tickets-1986391685002",
-        "title_zh": "Tastes of Chinatown Tour w/ Dim Sum $89 (Guided by Local Chinese)-Sm Group",
-        "state": "verified",
-        "reason": "matched:tastes,chinatown,tour,guided"
-      },
-      {
-        "id": "live_010",
-        "url": "https://www.eventbrite.com/e/the-original-southeast-asian-chinese-food-tourtm-105-small-group-tickets-1986391959824",
-        "finalUrl": "https://www.eventbrite.com/e/the-original-southeast-asian-chinese-food-tourtm-105-small-group-tickets-1986391959824",
-        "title_zh": "The Original Southeast Asian & Chinese Food Tour™ $105 - Small Group",
-        "state": "verified",
-        "reason": "matched:original,southeast,asian,chinese"
       },
       {
         "id": "live_011",
@@ -1456,22 +1457,6 @@
         "reason": "bot_shell_or_block_page"
       },
       {
-        "id": "live_020",
-        "url": "https://www.nycgovparks.org/events/2026/11/27/old-stone-house-open-hours",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/11/27/old-stone-house-open-hours",
-        "title_zh": "Old Stone House: Open Hours",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
-        "id": "live_021",
-        "url": "https://www.nycgovparks.org/events/2026/11/27/proximity-exhibition",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/11/27/proximity-exhibition",
-        "title_zh": "Proximity Exhibition",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
         "id": "live_022",
         "url": "https://www.nycgovparks.org/events/2026/12/01/forest-fitness",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/01/forest-fitness",
@@ -1515,6 +1500,33 @@
       },
       {
         "id": "live_011",
+        "url": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
+        "title_zh": "Festival of Lights: Santa in the Park",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_012",
+        "url": "https://www.nycgovparks.org/events/2026/12/05/family-art-project-weathering-a-storm",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/05/family-art-project-weathering-a-storm",
+        "title_zh": "Family Art Project: Weathering a Storm",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_013",
+        "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-baisley-pond-park",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-baisley-pond-park",
+        "title_zh": "NYRR Open Run: Baisley Pond Park",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_014",
         "url": "https://www.nycgovparks.org/events/2026/12/03/canceled-dance-fitness-thursdays",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/03/canceled-dance-fitness-thursdays",
         "title_zh": "CANCELED: Dance Fitness Thursdays",
