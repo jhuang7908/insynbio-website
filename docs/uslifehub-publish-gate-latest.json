@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-11-28",
+  "as_of": "2026-11-29",
   "timezone": "America/New_York",
   "publish_allowed": true,
   "failures": [],
   "subscribe_errors": [],
   "image_problems": [],
   "items_kept": 142,
-  "public": 126,
+  "public": 122,
   "hidden": [
     {
       "id": "live_004",
@@ -74,6 +74,21 @@
       "end": "2026-11-27"
     },
     {
+      "id": "live_011",
+      "title_zh": "Show Joyce Kilmer Park Your Love! Volunteer Stewardship Event!",
+      "end": "2026-11-28"
+    },
+    {
+      "id": "live_017",
+      "title_zh": "Family Art Project: Grateful for Trees Canvas Bags",
+      "end": "2026-11-28"
+    },
+    {
+      "id": "live_018",
+      "title_zh": "NYRR Open Run: Baisley Pond Park",
+      "end": "2026-11-28"
+    },
+    {
       "id": "live_019",
       "title_zh": "CANCELED: Dance Fitness Thursdays",
       "end": "2026-11-26"
@@ -87,6 +102,11 @@
       "id": "live_021",
       "title_zh": "Proximity Exhibition",
       "end": "2026-11-27"
+    },
+    {
+      "id": "live_024",
+      "title_zh": "NYRR Open Run: Crocheron Park",
+      "end": "2026-11-28"
     }
   ],
   "deleted_expired": [],
@@ -111,18 +131,23 @@
       "reason": "already_listed"
     },
     {
+      "url": "https://www.nycgovparks.org/events/2026/12/02/its-my-park-at-seth-low-playground-bealin-square",
+      "title_zh": "It's My Park at Seth Low Playground/ Bealin Square",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
       "url": "https://www.kingsborough.edu/ce/esl.html",
       "title_zh": "English as a Second Language (ESL)",
       "reason": "already_listed"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/03/nyrr-open-run-flushing-meadows-corona-park",
-      "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
-      "reason": "already_listed"
+      "url": "https://www.nycgovparks.org/events/2026/12/06/family-holiday-celebration-at-the-castle-in-fort-totten",
+      "title_zh": "Family Holiday Celebration at The Castle in Fort Totten",
+      "reason": "unverified:bot_shell_or_block_page"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/11/28/park-clean-up-at-joyce-kilmer-park",
-      "title_zh": "Show Joyce Kilmer Park Your Love! Volunteer Stewardship Event!",
+      "url": "https://www.nycgovparks.org/events/2026/12/03/nyrr-open-run-flushing-meadows-corona-park",
+      "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
       "reason": "already_listed"
     },
     {
@@ -151,8 +176,13 @@
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/05/family-art-project-weathering-a-storm",
+      "url": "https://www.nycgovparks.org/events/2026/12/06/family-art-project-weathering-a-storm",
       "title_zh": "Family Art Project: Weathering a Storm",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-cunningham-park",
+      "title_zh": "NYRR Open Run: Cunningham Park",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
@@ -164,16 +194,6 @@
       "url": "https://www.nycgovparks.org/events/2026/12/03/canceled-dance-fitness-thursdays",
       "title_zh": "CANCELED: Dance Fitness Thursdays",
       "reason": "unverified:bot_shell_or_block_page"
-    },
-    {
-      "url": "https://www.nycgovparks.org/events/2026/12/02/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
-      "title_zh": "Woodlawn Wednesdays: Volunteer Forest Restoration at Van Cortlandt Park",
-      "reason": "already_listed"
-    },
-    {
-      "url": "https://www.nycgovparks.org/events/2026/11/29/nyrr-open-run-cunningham-park",
-      "title_zh": "NYRR Open Run: Cunningham Park",
-      "reason": "already_listed"
     },
     {
       "url": "https://www.qcc.cuny.edu/ce/programs/community-english-as-a-second-language.html",
@@ -467,9 +487,9 @@
     }
   ],
   "link_check": {
-    "checked": 132,
+    "checked": 131,
     "verified": 50,
-    "unverified": 82,
+    "unverified": 81,
     "invalid": 0,
     "rows": [
       {
@@ -1078,7 +1098,7 @@
         "finalUrl": "https://www.aafe.org/",
         "title_zh": "AAFE 亚美权益促进会 — 社区与小企业服务",
         "state": "verified",
-        "reason": "matched:aafe,asian,americans,equality"
+        "reason": "matched:asian,americans,equality"
       },
       {
         "id": "live_120",
@@ -1173,8 +1193,8 @@
         "url": "https://www.careausa.com/",
         "finalUrl": "https://www.careausa.com/",
         "title_zh": "CAREA 华人地产协会 — 房地产培训与活动",
-        "state": "verified",
-        "reason": "matched:carea,chinese,american,real"
+        "state": "unverified",
+        "reason": "timeout"
       },
       {
         "id": "live_132",
@@ -1182,7 +1202,7 @@
         "finalUrl": "https://carsa2012.org/",
         "title_zh": "CARSA 美国华人餐饮业协会",
         "state": "unverified",
-        "reason": "content_not_confirmed"
+        "reason": "single_token"
       },
       {
         "id": "live_133",
@@ -1293,8 +1313,8 @@
         "url": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "finalUrl": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "title_zh": "哈佛高中生暑期预科 2027（本校）",
-        "state": "unverified",
-        "reason": "year_conflict"
+        "state": "verified",
+        "reason": "matched:harvard,college"
       },
       {
         "id": "camp_yale_yygs_2027",
@@ -1393,14 +1413,6 @@
         "reason": "bot_shell_or_block_page"
       },
       {
-        "id": "live_011",
-        "url": "https://www.nycgovparks.org/events/2026/11/28/park-clean-up-at-joyce-kilmer-park",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/11/28/park-clean-up-at-joyce-kilmer-park",
-        "title_zh": "Show Joyce Kilmer Park Your Love! Volunteer Stewardship Event!",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
         "id": "live_012",
         "url": "https://www.nycgovparks.org/events/2026/12/02/arts-culture-fun-be-bold-ballet-programming",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/02/arts-culture-fun-be-bold-ballet-programming",
@@ -1441,22 +1453,6 @@
         "reason": "bot_shell_or_block_page"
       },
       {
-        "id": "live_017",
-        "url": "https://www.nycgovparks.org/events/2026/11/28/family-art-project-grateful-for-trees-canvas-bags",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/11/28/family-art-project-grateful-for-trees-canvas-bags",
-        "title_zh": "Family Art Project: Grateful for Trees Canvas Bags",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
-        "id": "live_018",
-        "url": "https://www.nycgovparks.org/events/2026/11/28/nyrr-open-run-baisley-pond-park",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/11/28/nyrr-open-run-baisley-pond-park",
-        "title_zh": "NYRR Open Run: Baisley Pond Park",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
         "id": "live_022",
         "url": "https://www.nycgovparks.org/events/2026/12/01/forest-fitness",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/01/forest-fitness",
@@ -1473,14 +1469,6 @@
         "reason": "bot_shell_or_block_page"
       },
       {
-        "id": "live_024",
-        "url": "https://www.nycgovparks.org/events/2026/11/28/nyrr-open-run-crocheron-park",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/11/28/nyrr-open-run-crocheron-park",
-        "title_zh": "NYRR Open Run: Crocheron Park",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
         "id": "live_001",
         "url": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
         "finalUrl": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
@@ -1490,7 +1478,25 @@
         "candidate": true
       },
       {
-        "id": "live_007",
+        "id": "live_004",
+        "url": "https://www.nycgovparks.org/events/2026/12/02/its-my-park-at-seth-low-playground-bealin-square",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/02/its-my-park-at-seth-low-playground-bealin-square",
+        "title_zh": "It's My Park at Seth Low Playground/ Bealin Square",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_006",
+        "url": "https://www.nycgovparks.org/events/2026/12/06/family-holiday-celebration-at-the-castle-in-fort-totten",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/06/family-holiday-celebration-at-the-castle-in-fort-totten",
+        "title_zh": "Family Holiday Celebration at The Castle in Fort Totten",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_008",
         "url": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
         "title_zh": "Total Body Fitness",
@@ -1499,7 +1505,7 @@
         "candidate": true
       },
       {
-        "id": "live_011",
+        "id": "live_012",
         "url": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
         "title_zh": "Festival of Lights: Santa in the Park",
@@ -1508,16 +1514,25 @@
         "candidate": true
       },
       {
-        "id": "live_012",
-        "url": "https://www.nycgovparks.org/events/2026/12/05/family-art-project-weathering-a-storm",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/05/family-art-project-weathering-a-storm",
+        "id": "live_013",
+        "url": "https://www.nycgovparks.org/events/2026/12/06/family-art-project-weathering-a-storm",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/06/family-art-project-weathering-a-storm",
         "title_zh": "Family Art Project: Weathering a Storm",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
       },
       {
-        "id": "live_013",
+        "id": "live_014",
+        "url": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-cunningham-park",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-cunningham-park",
+        "title_zh": "NYRR Open Run: Cunningham Park",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_015",
         "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-baisley-pond-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-baisley-pond-park",
         "title_zh": "NYRR Open Run: Baisley Pond Park",
@@ -1526,7 +1541,7 @@
         "candidate": true
       },
       {
-        "id": "live_014",
+        "id": "live_016",
         "url": "https://www.nycgovparks.org/events/2026/12/03/canceled-dance-fitness-thursdays",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/03/canceled-dance-fitness-thursdays",
         "title_zh": "CANCELED: Dance Fitness Thursdays",
