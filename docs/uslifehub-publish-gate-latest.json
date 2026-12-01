@@ -1,18 +1,13 @@
 {
-  "as_of": "2026-11-29",
+  "as_of": "2026-11-30",
   "timezone": "America/New_York",
   "publish_allowed": true,
   "failures": [],
   "subscribe_errors": [],
   "image_problems": [],
-  "items_kept": 142,
-  "public": 122,
+  "items_kept": 141,
+  "public": 120,
   "hidden": [
-    {
-      "id": "live_004",
-      "title_zh": "2026年10月",
-      "end": "2026-10-30"
-    },
     {
       "id": "live_009",
       "title_zh": "查看活动 →",
@@ -79,6 +74,11 @@
       "end": "2026-11-28"
     },
     {
+      "id": "live_016",
+      "title_zh": "NYRR Open Run: Cunningham Park",
+      "end": "2026-11-29"
+    },
+    {
       "id": "live_017",
       "title_zh": "Family Art Project: Grateful for Trees Canvas Bags",
       "end": "2026-11-28"
@@ -104,12 +104,25 @@
       "end": "2026-11-27"
     },
     {
+      "id": "live_023",
+      "title_zh": "Yoga in the Garden",
+      "end": "2026-11-29"
+    },
+    {
       "id": "live_024",
       "title_zh": "NYRR Open Run: Crocheron Park",
       "end": "2026-11-28"
     }
   ],
-  "deleted_expired": [],
+  "deleted_expired": [
+    {
+      "id": "live_004",
+      "title_zh": "2026年10月",
+      "url": "https://www.careausa.com/event/33rd-anniversary-gala",
+      "end": "2026-10-30",
+      "reason": "ended_full_calendar_month"
+    }
+  ],
   "removed_duplicates": [],
   "removed_mismatches": [],
   "removed_invalid": [],
@@ -118,7 +131,7 @@
     {
       "url": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
       "title_zh": "HSE (GED) and College Prep",
-      "reason": "unverified:content_not_confirmed"
+      "reason": "unverified:timeout"
     },
     {
       "url": "https://www.kingsborough.edu/ce/hse_courses.html",
@@ -156,12 +169,12 @@
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/02/arts-culture-fun-be-bold-ballet-programming",
+      "url": "https://www.nycgovparks.org/events/2026/12/07/arts-culture-fun-be-bold-ballet-programming",
       "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
-      "reason": "already_listed"
+      "reason": "unverified:bot_shell_or_block_page"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/11/30/arts-culture-fun-be-bold-ballet-programming",
+      "url": "https://www.nycgovparks.org/events/2026/12/02/arts-culture-fun-be-bold-ballet-programming",
       "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
       "reason": "already_listed"
     },
@@ -208,7 +221,7 @@
     {
       "url": "https://www.careausa.com/event/33rd-anniversary-gala",
       "title_zh": "33rd Anniversary Gala",
-      "reason": "already_listed"
+      "reason": "not_a_future_dated_session"
     },
     {
       "url": "https://www.cmpny.org/news/events/classes/2026/8/4/summer-fun-amp-fall-registration-at-cmp-chinese-school",
@@ -487,9 +500,9 @@
     }
   ],
   "link_check": {
-    "checked": 131,
-    "verified": 50,
-    "unverified": 81,
+    "checked": 130,
+    "verified": 51,
+    "unverified": 79,
     "invalid": 0,
     "rows": [
       {
@@ -537,8 +550,8 @@
         "url": "https://www.cmpny.org/news/events/classes/category/SYEP",
         "finalUrl": "https://www.cmpny.org/news/events/classes/category/SYEP",
         "title_zh": "2026 年夏季青少年就业计划（SYEP）现已开放申请！（截止日期为3月13日）",
-        "state": "unverified",
-        "reason": "single_token"
+        "state": "verified",
+        "reason": "matched:syep,open"
       },
       {
         "id": "live_040",
@@ -658,7 +671,7 @@
         "finalUrl": "https://www.sapaweb.org/2026annualprogramsandevent",
         "title_zh": "SAPA 2026 年度项目与活动",
         "state": "unverified",
-        "reason": "content_not_confirmed"
+        "reason": "bot_shell_or_block_page"
       },
       {
         "id": "live_057",
@@ -1074,7 +1087,7 @@
         "finalUrl": "https://www.cmpny.org/cmp-career-development",
         "title_zh": "CMP 唐人街人力中心 — 职业培训（501c3）",
         "state": "verified",
-        "reason": "matched:chinatown,manpower,career,development"
+        "reason": "matched:career,development"
       },
       {
         "id": "live_117",
@@ -1098,7 +1111,7 @@
         "finalUrl": "https://www.aafe.org/",
         "title_zh": "AAFE 亚美权益促进会 — 社区与小企业服务",
         "state": "verified",
-        "reason": "matched:asian,americans,equality"
+        "reason": "matched:aafe,asian,americans,equality"
       },
       {
         "id": "live_120",
@@ -1193,8 +1206,8 @@
         "url": "https://www.careausa.com/",
         "finalUrl": "https://www.careausa.com/",
         "title_zh": "CAREA 华人地产协会 — 房地产培训与活动",
-        "state": "unverified",
-        "reason": "timeout"
+        "state": "verified",
+        "reason": "matched:carea,chinese,american,real"
       },
       {
         "id": "live_132",
@@ -1377,8 +1390,8 @@
         "url": "https://www.kingsborough.edu/ce/hse_courses.html",
         "finalUrl": "https://www.kingsborough.edu/ce/hse_courses.html",
         "title_zh": "High School Equivalency (HSE/GED)",
-        "state": "verified",
-        "reason": "matched:high,school,equivalency"
+        "state": "unverified",
+        "reason": "timeout"
       },
       {
         "id": "live_003",
@@ -1445,26 +1458,10 @@
         "reason": "bot_shell_or_block_page"
       },
       {
-        "id": "live_016",
-        "url": "https://www.nycgovparks.org/events/2026/11/29/nyrr-open-run-cunningham-park",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/11/29/nyrr-open-run-cunningham-park",
-        "title_zh": "NYRR Open Run: Cunningham Park",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
         "id": "live_022",
         "url": "https://www.nycgovparks.org/events/2026/12/01/forest-fitness",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/01/forest-fitness",
         "title_zh": "Forest Fitness",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
-        "id": "live_023",
-        "url": "https://www.nycgovparks.org/events/2026/11/29/yoga-in-the-garden",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/11/29/yoga-in-the-garden",
-        "title_zh": "Yoga in the Garden",
         "state": "unverified",
         "reason": "bot_shell_or_block_page"
       },
@@ -1474,7 +1471,7 @@
         "finalUrl": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
         "title_zh": "HSE (GED) and College Prep",
         "state": "unverified",
-        "reason": "content_not_confirmed",
+        "reason": "timeout",
         "candidate": true
       },
       {
@@ -1500,6 +1497,15 @@
         "url": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
         "title_zh": "Total Body Fitness",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_009",
+        "url": "https://www.nycgovparks.org/events/2026/12/07/arts-culture-fun-be-bold-ballet-programming",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/07/arts-culture-fun-be-bold-ballet-programming",
+        "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
