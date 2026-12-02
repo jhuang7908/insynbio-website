@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-02",
   "timezone": "America/New_York",
   "publish_allowed": true,
   "failures": [],
   "subscribe_errors": [],
   "image_problems": [],
   "items_kept": 141,
-  "public": 120,
+  "public": 114,
   "hidden": [
     {
       "id": "live_009",
@@ -49,6 +49,26 @@
       "end": "2026-11-20"
     },
     {
+      "id": "live_002",
+      "title_zh": "High School Equivalency (HSE/GED)",
+      "end": "2026-11-30"
+    },
+    {
+      "id": "live_003",
+      "title_zh": "Continuing Education Workforce Development",
+      "end": "2026-11-30"
+    },
+    {
+      "id": "live_005",
+      "title_zh": "English as a Second Language (ESL)",
+      "end": "2026-11-30"
+    },
+    {
+      "id": "live_003",
+      "title_zh": "Asian American LitFest Kickoff Celebration & Fundraiser with Kundiman",
+      "end": "2026-12-01"
+    },
+    {
       "id": "live_007",
       "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
       "end": "2026-11-26"
@@ -72,6 +92,11 @@
       "id": "live_011",
       "title_zh": "Show Joyce Kilmer Park Your Love! Volunteer Stewardship Event!",
       "end": "2026-11-28"
+    },
+    {
+      "id": "live_013",
+      "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
+      "end": "2026-11-30"
     },
     {
       "id": "live_016",
@@ -104,6 +129,11 @@
       "end": "2026-11-27"
     },
     {
+      "id": "live_022",
+      "title_zh": "Forest Fitness",
+      "end": "2026-12-01"
+    },
+    {
       "id": "live_023",
       "title_zh": "Yoga in the Garden",
       "end": "2026-11-29"
@@ -114,15 +144,7 @@
       "end": "2026-11-28"
     }
   ],
-  "deleted_expired": [
-    {
-      "id": "live_004",
-      "title_zh": "2026年10月",
-      "url": "https://www.careausa.com/event/33rd-anniversary-gala",
-      "end": "2026-10-30",
-      "reason": "ended_full_calendar_month"
-    }
-  ],
+  "deleted_expired": [],
   "removed_duplicates": [],
   "removed_mismatches": [],
   "removed_invalid": [],
@@ -131,7 +153,7 @@
     {
       "url": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
       "title_zh": "HSE (GED) and College Prep",
-      "reason": "unverified:timeout"
+      "reason": "unverified:content_not_confirmed"
     },
     {
       "url": "https://www.kingsborough.edu/ce/hse_courses.html",
@@ -154,11 +176,6 @@
       "reason": "already_listed"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/06/family-holiday-celebration-at-the-castle-in-fort-totten",
-      "title_zh": "Family Holiday Celebration at The Castle in Fort Totten",
-      "reason": "unverified:bot_shell_or_block_page"
-    },
-    {
       "url": "https://www.nycgovparks.org/events/2026/12/03/nyrr-open-run-flushing-meadows-corona-park",
       "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
       "reason": "already_listed"
@@ -166,6 +183,11 @@
     {
       "url": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
       "title_zh": "Total Body Fitness",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
+      "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
@@ -179,18 +201,18 @@
       "reason": "already_listed"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/02/holiday-tree-lighting",
-      "title_zh": "Holiday Tree Lighting",
-      "reason": "already_listed"
-    },
-    {
       "url": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
       "title_zh": "Festival of Lights: Santa in the Park",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/06/family-art-project-weathering-a-storm",
-      "title_zh": "Family Art Project: Weathering a Storm",
+      "url": "https://www.nycgovparks.org/events/2026/12/09/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
+      "title_zh": "Woodlawn Wednesdays: Volunteer Forest Restoration at Van Cortlandt Park",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/2026/12/09/workshop-for-volunteerslets-get-outside-engaging-youth-in-pa",
+      "title_zh": "Workshop for Volunteers–Let’s Get Outside: Engaging Youth in Park Stewardship",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
@@ -500,9 +522,9 @@
     }
   ],
   "link_check": {
-    "checked": 130,
-    "verified": 51,
-    "unverified": 79,
+    "checked": 125,
+    "verified": 48,
+    "unverified": 77,
     "invalid": 0,
     "rows": [
       {
@@ -1087,7 +1109,7 @@
         "finalUrl": "https://www.cmpny.org/cmp-career-development",
         "title_zh": "CMP 唐人街人力中心 — 职业培训（501c3）",
         "state": "verified",
-        "reason": "matched:career,development"
+        "reason": "matched:chinatown,manpower,career,development"
       },
       {
         "id": "live_117",
@@ -1111,7 +1133,7 @@
         "finalUrl": "https://www.aafe.org/",
         "title_zh": "AAFE 亚美权益促进会 — 社区与小企业服务",
         "state": "verified",
-        "reason": "matched:aafe,asian,americans,equality"
+        "reason": "matched:asian,americans,equality"
       },
       {
         "id": "live_120",
@@ -1175,7 +1197,7 @@
         "finalUrl": "https://www.cbany.org/",
         "title_zh": "美国纽约华人总商会 (CBANY)",
         "state": "unverified",
-        "reason": "content_not_confirmed"
+        "reason": "bot_shell_or_block_page"
       },
       {
         "id": "live_128",
@@ -1386,38 +1408,6 @@
         "reason": "matched:girl,scouts,greater"
       },
       {
-        "id": "live_002",
-        "url": "https://www.kingsborough.edu/ce/hse_courses.html",
-        "finalUrl": "https://www.kingsborough.edu/ce/hse_courses.html",
-        "title_zh": "High School Equivalency (HSE/GED)",
-        "state": "unverified",
-        "reason": "timeout"
-      },
-      {
-        "id": "live_003",
-        "url": "https://www.qcc.cuny.edu/ce/index.html",
-        "finalUrl": "https://www.qcc.cuny.edu/ce/index.html",
-        "title_zh": "Continuing Education Workforce Development",
-        "state": "verified",
-        "reason": "matched:continuing,education,workforce,development"
-      },
-      {
-        "id": "live_005",
-        "url": "https://www.kingsborough.edu/ce/esl.html",
-        "finalUrl": "https://www.kingsborough.edu/ce/esl.html",
-        "title_zh": "English as a Second Language (ESL)",
-        "state": "verified",
-        "reason": "matched:english,second,language"
-      },
-      {
-        "id": "live_003",
-        "url": "https://www.eventbrite.com/e/asian-american-litfest-kickoff-celebration-fundraiser-with-kundiman-tickets-2005033142102",
-        "finalUrl": "https://www.eventbrite.com/e/asian-american-litfest-kickoff-celebration-fundraiser-with-kundiman-tickets-2005033142102",
-        "title_zh": "Asian American LitFest Kickoff Celebration & Fundraiser with Kundiman",
-        "state": "verified",
-        "reason": "matched:asian,american,litfest,kickoff"
-      },
-      {
         "id": "live_006",
         "url": "https://www.nycgovparks.org/events/2026/12/03/nyrr-open-run-flushing-meadows-corona-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/03/nyrr-open-run-flushing-meadows-corona-park",
@@ -1429,14 +1419,6 @@
         "id": "live_012",
         "url": "https://www.nycgovparks.org/events/2026/12/02/arts-culture-fun-be-bold-ballet-programming",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/02/arts-culture-fun-be-bold-ballet-programming",
-        "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
-        "id": "live_013",
-        "url": "https://www.nycgovparks.org/events/2026/11/30/arts-culture-fun-be-bold-ballet-programming",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/11/30/arts-culture-fun-be-bold-ballet-programming",
         "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
         "state": "unverified",
         "reason": "bot_shell_or_block_page"
@@ -1458,20 +1440,12 @@
         "reason": "bot_shell_or_block_page"
       },
       {
-        "id": "live_022",
-        "url": "https://www.nycgovparks.org/events/2026/12/01/forest-fitness",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/01/forest-fitness",
-        "title_zh": "Forest Fitness",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
         "id": "live_001",
         "url": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
         "finalUrl": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
         "title_zh": "HSE (GED) and College Prep",
         "state": "unverified",
-        "reason": "timeout",
+        "reason": "content_not_confirmed",
         "candidate": true
       },
       {
@@ -1484,19 +1458,19 @@
         "candidate": true
       },
       {
-        "id": "live_006",
-        "url": "https://www.nycgovparks.org/events/2026/12/06/family-holiday-celebration-at-the-castle-in-fort-totten",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/06/family-holiday-celebration-at-the-castle-in-fort-totten",
-        "title_zh": "Family Holiday Celebration at The Castle in Fort Totten",
+        "id": "live_007",
+        "url": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
+        "title_zh": "Total Body Fitness",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
       },
       {
         "id": "live_008",
-        "url": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
-        "title_zh": "Total Body Fitness",
+        "url": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
+        "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
@@ -1511,7 +1485,7 @@
         "candidate": true
       },
       {
-        "id": "live_012",
+        "id": "live_011",
         "url": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
         "title_zh": "Festival of Lights: Santa in the Park",
@@ -1520,10 +1494,19 @@
         "candidate": true
       },
       {
+        "id": "live_012",
+        "url": "https://www.nycgovparks.org/events/2026/12/09/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/09/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
+        "title_zh": "Woodlawn Wednesdays: Volunteer Forest Restoration at Van Cortlandt Park",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
         "id": "live_013",
-        "url": "https://www.nycgovparks.org/events/2026/12/06/family-art-project-weathering-a-storm",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/06/family-art-project-weathering-a-storm",
-        "title_zh": "Family Art Project: Weathering a Storm",
+        "url": "https://www.nycgovparks.org/events/2026/12/09/workshop-for-volunteerslets-get-outside-engaging-youth-in-pa",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/09/workshop-for-volunteerslets-get-outside-engaging-youth-in-pa",
+        "title_zh": "Workshop for Volunteers–Let’s Get Outside: Engaging Youth in Park Stewardship",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
