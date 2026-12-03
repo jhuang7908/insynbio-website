@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "timezone": "America/New_York",
   "publish_allowed": true,
   "failures": [],
   "subscribe_errors": [],
   "image_problems": [],
   "items_kept": 141,
-  "public": 114,
+  "public": 111,
   "hidden": [
     {
       "id": "live_009",
@@ -94,9 +94,24 @@
       "end": "2026-11-28"
     },
     {
+      "id": "live_012",
+      "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
+      "end": "2026-12-02"
+    },
+    {
       "id": "live_013",
       "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
       "end": "2026-11-30"
+    },
+    {
+      "id": "live_014",
+      "title_zh": "Holiday Tree Lighting",
+      "end": "2026-12-02"
+    },
+    {
+      "id": "live_015",
+      "title_zh": "Woodlawn Wednesdays: Volunteer Forest Restoration at Van Cortlandt Park",
+      "end": "2026-12-02"
     },
     {
       "id": "live_016",
@@ -166,19 +181,14 @@
       "reason": "already_listed"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/02/its-my-park-at-seth-low-playground-bealin-square",
-      "title_zh": "It's My Park at Seth Low Playground/ Bealin Square",
-      "reason": "unverified:bot_shell_or_block_page"
-    },
-    {
       "url": "https://www.kingsborough.edu/ce/esl.html",
       "title_zh": "English as a Second Language (ESL)",
       "reason": "already_listed"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/03/nyrr-open-run-flushing-meadows-corona-park",
+      "url": "https://www.nycgovparks.org/events/2026/12/10/nyrr-open-run-flushing-meadows-corona-park",
       "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
-      "reason": "already_listed"
+      "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
@@ -196,13 +206,18 @@
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/02/arts-culture-fun-be-bold-ballet-programming",
-      "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
-      "reason": "already_listed"
+      "url": "https://www.nycgovparks.org/events/2026/12/05/its-my-park-at-moore-homestead-playground",
+      "title_zh": "It's My Park at Moore Homestead Playground",
+      "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
       "title_zh": "Festival of Lights: Santa in the Park",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/2026/12/10/dance-fitness-thursdays",
+      "title_zh": "Dance Fitness Thursdays",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
@@ -216,6 +231,11 @@
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
+      "url": "https://www.nycgovparks.org/events/2026/12/06/family-art-project-weathering-a-storm",
+      "title_zh": "Family Art Project: Weathering a Storm",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
       "url": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-cunningham-park",
       "title_zh": "NYRR Open Run: Cunningham Park",
       "reason": "unverified:bot_shell_or_block_page"
@@ -223,11 +243,6 @@
     {
       "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-baisley-pond-park",
       "title_zh": "NYRR Open Run: Baisley Pond Park",
-      "reason": "unverified:bot_shell_or_block_page"
-    },
-    {
-      "url": "https://www.nycgovparks.org/events/2026/12/03/canceled-dance-fitness-thursdays",
-      "title_zh": "CANCELED: Dance Fitness Thursdays",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
@@ -522,8 +537,8 @@
     }
   ],
   "link_check": {
-    "checked": 125,
-    "verified": 48,
+    "checked": 124,
+    "verified": 47,
     "unverified": 77,
     "invalid": 0,
     "rows": [
@@ -1060,8 +1075,8 @@
         "url": "https://www.queenslibrary.org/about-us/locations/flushing",
         "finalUrl": "https://www.queenslibrary.org/about-us/locations/flushing",
         "title_zh": "皇后区图书馆法拉盛分馆 — 活动与课程入口",
-        "state": "verified",
-        "reason": "matched:queens,public,library,flushing"
+        "state": "unverified",
+        "reason": "timeout"
       },
       {
         "id": "live_111",
@@ -1109,7 +1124,7 @@
         "finalUrl": "https://www.cmpny.org/cmp-career-development",
         "title_zh": "CMP 唐人街人力中心 — 职业培训（501c3）",
         "state": "verified",
-        "reason": "matched:chinatown,manpower,career,development"
+        "reason": "matched:career,development"
       },
       {
         "id": "live_117",
@@ -1165,7 +1180,7 @@
         "finalUrl": "https://www.nycaba.org/",
         "title_zh": "NYCABA 纽约华人银行家协会（专业协会 501c6）",
         "state": "unverified",
-        "reason": "bot_shell_or_block_page"
+        "reason": "content_not_confirmed"
       },
       {
         "id": "live_124",
@@ -1416,30 +1431,6 @@
         "reason": "bot_shell_or_block_page"
       },
       {
-        "id": "live_012",
-        "url": "https://www.nycgovparks.org/events/2026/12/02/arts-culture-fun-be-bold-ballet-programming",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/02/arts-culture-fun-be-bold-ballet-programming",
-        "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
-        "id": "live_014",
-        "url": "https://www.nycgovparks.org/events/2026/12/02/holiday-tree-lighting",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/02/holiday-tree-lighting",
-        "title_zh": "Holiday Tree Lighting",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
-        "id": "live_015",
-        "url": "https://www.nycgovparks.org/events/2026/12/02/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/02/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
-        "title_zh": "Woodlawn Wednesdays: Volunteer Forest Restoration at Van Cortlandt Park",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
-      },
-      {
         "id": "live_001",
         "url": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
         "finalUrl": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
@@ -1449,16 +1440,16 @@
         "candidate": true
       },
       {
-        "id": "live_004",
-        "url": "https://www.nycgovparks.org/events/2026/12/02/its-my-park-at-seth-low-playground-bealin-square",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/02/its-my-park-at-seth-low-playground-bealin-square",
-        "title_zh": "It's My Park at Seth Low Playground/ Bealin Square",
+        "id": "live_005",
+        "url": "https://www.nycgovparks.org/events/2026/12/10/nyrr-open-run-flushing-meadows-corona-park",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/10/nyrr-open-run-flushing-meadows-corona-park",
+        "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
       },
       {
-        "id": "live_007",
+        "id": "live_006",
         "url": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/04/total-body-fitness",
         "title_zh": "Total Body Fitness",
@@ -1467,7 +1458,7 @@
         "candidate": true
       },
       {
-        "id": "live_008",
+        "id": "live_007",
         "url": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
         "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
@@ -1476,7 +1467,7 @@
         "candidate": true
       },
       {
-        "id": "live_009",
+        "id": "live_008",
         "url": "https://www.nycgovparks.org/events/2026/12/07/arts-culture-fun-be-bold-ballet-programming",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/07/arts-culture-fun-be-bold-ballet-programming",
         "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
@@ -1485,10 +1476,28 @@
         "candidate": true
       },
       {
-        "id": "live_011",
+        "id": "live_009",
+        "url": "https://www.nycgovparks.org/events/2026/12/05/its-my-park-at-moore-homestead-playground",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/05/its-my-park-at-moore-homestead-playground",
+        "title_zh": "It's My Park at Moore Homestead Playground",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_010",
         "url": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/05/festival-of-lights-santa-in-the-park",
         "title_zh": "Festival of Lights: Santa in the Park",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_011",
+        "url": "https://www.nycgovparks.org/events/2026/12/10/dance-fitness-thursdays",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/10/dance-fitness-thursdays",
+        "title_zh": "Dance Fitness Thursdays",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
@@ -1513,6 +1522,15 @@
       },
       {
         "id": "live_014",
+        "url": "https://www.nycgovparks.org/events/2026/12/06/family-art-project-weathering-a-storm",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/06/family-art-project-weathering-a-storm",
+        "title_zh": "Family Art Project: Weathering a Storm",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_015",
         "url": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-cunningham-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-cunningham-park",
         "title_zh": "NYRR Open Run: Cunningham Park",
@@ -1521,19 +1539,10 @@
         "candidate": true
       },
       {
-        "id": "live_015",
+        "id": "live_016",
         "url": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-baisley-pond-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/05/nyrr-open-run-baisley-pond-park",
         "title_zh": "NYRR Open Run: Baisley Pond Park",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page",
-        "candidate": true
-      },
-      {
-        "id": "live_016",
-        "url": "https://www.nycgovparks.org/events/2026/12/03/canceled-dance-fitness-thursdays",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/03/canceled-dance-fitness-thursdays",
-        "title_zh": "CANCELED: Dance Fitness Thursdays",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
