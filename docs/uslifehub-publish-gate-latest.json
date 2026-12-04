@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "timezone": "America/New_York",
   "publish_allowed": true,
   "failures": [],
   "subscribe_errors": [],
   "image_problems": [],
   "items_kept": 141,
-  "public": 111,
+  "public": 110,
   "hidden": [
     {
       "id": "live_009",
@@ -67,6 +67,11 @@
       "id": "live_003",
       "title_zh": "Asian American LitFest Kickoff Celebration & Fundraiser with Kundiman",
       "end": "2026-12-01"
+    },
+    {
+      "id": "live_006",
+      "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
+      "end": "2026-12-03"
     },
     {
       "id": "live_007",
@@ -331,6 +336,11 @@
       "reason": "already_listed"
     },
     {
+      "url": "https://www.nyc.gov/site/hra/help/ma-delinking.page",
+      "title_zh": "Medicaid Delinking",
+      "reason": "not_a_future_dated_session"
+    },
+    {
       "url": "https://www.nyc.gov/assets/hra/downloads/pdf/services/health/MA-Delink-Oct-FAQ.pdf",
       "title_zh": "Learn more and see what steps to take next in our Medicaid Changes FAQ",
       "reason": "not_a_future_dated_session"
@@ -348,16 +358,6 @@
     {
       "url": "https://www.nyc.gov/site/hra/help/other-services.page",
       "title_zh": "Other Benefits & Services",
-      "reason": "already_listed"
-    },
-    {
-      "url": "https://www.nyc.gov/site/hra/help/benefitreplacement.page",
-      "title_zh": "Benefit Replacement",
-      "reason": "already_listed"
-    },
-    {
-      "url": "https://www.nyc.gov/site/hra/help/child-care-benefits.page",
-      "title_zh": "Child Care Services",
       "reason": "already_listed"
     },
     {
@@ -534,11 +534,16 @@
       "url": "https://www.flushingbid.com/",
       "title_zh": "法拉盛 BID — 商圈餐饮与节庆活动",
       "reason": "already_listed"
+    },
+    {
+      "url": "https://hainanassociation.com/%e6%b4%bb%e5%8a%a8%e9%a2%84%e5%91%8a-2/",
+      "title_zh": "纽约海南同乡会 — 活动预告",
+      "reason": "already_listed"
     }
   ],
   "link_check": {
-    "checked": 124,
-    "verified": 47,
+    "checked": 123,
+    "verified": 46,
     "unverified": 77,
     "invalid": 0,
     "rows": [
@@ -1124,7 +1129,7 @@
         "finalUrl": "https://www.cmpny.org/cmp-career-development",
         "title_zh": "CMP 唐人街人力中心 — 职业培训（501c3）",
         "state": "verified",
-        "reason": "matched:career,development"
+        "reason": "matched:chinatown,manpower,career,development"
       },
       {
         "id": "live_117",
@@ -1180,7 +1185,7 @@
         "finalUrl": "https://www.nycaba.org/",
         "title_zh": "NYCABA 纽约华人银行家协会（专业协会 501c6）",
         "state": "unverified",
-        "reason": "content_not_confirmed"
+        "reason": "bot_shell_or_block_page"
       },
       {
         "id": "live_124",
@@ -1363,8 +1368,8 @@
         "url": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "finalUrl": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "title_zh": "哈佛高中生暑期预科 2027（本校）",
-        "state": "verified",
-        "reason": "matched:harvard,college"
+        "state": "unverified",
+        "reason": "year_conflict"
       },
       {
         "id": "camp_yale_yygs_2027",
@@ -1421,14 +1426,6 @@
         "title_zh": "纽约女童军 Girl Scouts of Greater New York",
         "state": "verified",
         "reason": "matched:girl,scouts,greater"
-      },
-      {
-        "id": "live_006",
-        "url": "https://www.nycgovparks.org/events/2026/12/03/nyrr-open-run-flushing-meadows-corona-park",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/03/nyrr-open-run-flushing-meadows-corona-park",
-        "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page"
       },
       {
         "id": "live_001",
