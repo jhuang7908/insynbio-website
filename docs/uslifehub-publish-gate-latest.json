@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-05",
+  "as_of": "2026-12-06",
   "timezone": "America/New_York",
   "publish_allowed": true,
   "failures": [],
@@ -221,8 +221,18 @@
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/05/its-my-park-at-moore-homestead-playground",
-      "title_zh": "It's My Park at Moore Homestead Playground",
+      "url": "https://www.nycgovparks.org/events/2026/12/13/family-art-project-starry-night-sky",
+      "title_zh": "Family Art Project: Starry Night Sky",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-cunningham-park",
+      "title_zh": "NYRR Open Run: Cunningham Park",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/2026/12/13/warming-winter-yoga",
+      "title_zh": "Warming Winter Yoga",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
@@ -236,18 +246,8 @@
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/10/dance-fitness-thursdays",
-      "title_zh": "Dance Fitness Thursdays",
-      "reason": "unverified:bot_shell_or_block_page"
-    },
-    {
       "url": "https://www.nycgovparks.org/events/2026/12/09/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
       "title_zh": "Woodlawn Wednesdays: Volunteer Forest Restoration at Van Cortlandt Park",
-      "reason": "unverified:bot_shell_or_block_page"
-    },
-    {
-      "url": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-cunningham-park",
-      "title_zh": "NYRR Open Run: Cunningham Park",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
@@ -268,6 +268,26 @@
     {
       "url": "https://www.cmpny.org/news/events/classes/2026/8/4/summer-fun-amp-fall-registration-at-cmp-chinese-school",
       "title_zh": "CMP Chinese School: Fall Registration is Open!",
+      "reason": "already_listed"
+    },
+    {
+      "url": "https://fcbainc.org//2024-lunar-new-year-parade/",
+      "title_zh": "2024 Lunar New Year Parade",
+      "reason": "already_listed"
+    },
+    {
+      "url": "https://fcbainc.org//2019-lunar-new-year-parade/",
+      "title_zh": "2019 Lunar New Year Parade",
+      "reason": "already_listed"
+    },
+    {
+      "url": "https://fcbainc.org//2017-lunar-new-year-parade/",
+      "title_zh": "2017 Lunar New Year Parade",
+      "reason": "already_listed"
+    },
+    {
+      "url": "https://fcbainc.org//2016-lunar-new-year-parade/",
+      "title_zh": "2016 Lunar New Year Parade",
       "reason": "already_listed"
     },
     {
@@ -311,11 +331,6 @@
       "reason": "already_listed"
     },
     {
-      "url": "https://sf.freddiemac.com/realestatepros?utm_source=AREAA_Sponsorship_Ad&amp;utm_medium=Web&amp;utm_campaign=FRE_Branding&amp;utm_id=Partner_Agreement_AREAA",
-      "title_zh": "Growing Opportunities",
-      "reason": "not_a_future_dated_session"
-    },
-    {
       "url": "https://www.cmpny.org/news/events/classes/2026/8/7/kids-art-contest-2026-calling-all-young-artists",
       "title_zh": "Kids Art Contest 2026: Calling All Young Artists!",
       "reason": "already_listed"
@@ -328,11 +343,6 @@
     {
       "url": "https://www.nyc.gov/assets/hra/downloads/pdf/services/health/MA-Delink-Oct-FAQ.pdf",
       "title_zh": "Learn more and see what steps to take next in our Medicaid Changes FAQ",
-      "reason": "not_a_future_dated_session"
-    },
-    {
-      "url": "https://www.nyc.gov/site/dcla/about/pressrelease/PR-2026-9-9-Materials-for-the-Arts-Presents-The-Accidental-Archive-a-New-Exhibition-by-MFTA-Artist-in-Residence-sToLen.page",
-      "title_zh": "MFTA Presents “The Accidental Archive” by sTo Len",
       "reason": "not_a_future_dated_session"
     },
     {
@@ -349,11 +359,6 @@
       "url": "https://www.nyc.gov/site/hra/help/other-services.page",
       "title_zh": "Other Benefits & Services",
       "reason": "already_listed"
-    },
-    {
-      "url": "https://www.nyc.gov/mayors-office/news/2026/10/mayor-mamdani-doubles-grants-for-new-york-city-artists-from--5-0",
-      "title_zh": "Mayor Mamdani Doubles Grants for New York City Artists from $5,000 to $10,000",
-      "reason": "not_a_future_dated_session"
     },
     {
       "url": "https://access.nyc.gov/",
@@ -534,17 +539,12 @@
       "url": "https://hainanassociation.com/%e6%b4%bb%e5%8a%a8%e9%a2%84%e5%91%8a-2/",
       "title_zh": "纽约海南同乡会 — 活动预告",
       "reason": "already_listed"
-    },
-    {
-      "url": "https://www.shanghaiusa.org/calendar-of-events",
-      "title_zh": "美国上海同乡会 — 活动日历",
-      "reason": "already_listed"
     }
   ],
   "link_check": {
     "checked": 123,
-    "verified": 38,
-    "unverified": 85,
+    "verified": 47,
+    "unverified": 76,
     "invalid": 0,
     "rows": [
       {
@@ -592,24 +592,24 @@
         "url": "https://www.cmpny.org/news/events/classes/category/SYEP",
         "finalUrl": "https://www.cmpny.org/news/events/classes/category/SYEP",
         "title_zh": "2026 年夏季青少年就业计划（SYEP）现已开放申请！（截止日期为3月13日）",
-        "state": "verified",
-        "reason": "matched:syep,open"
+        "state": "unverified",
+        "reason": "single_token"
       },
       {
         "id": "live_040",
         "url": "https://fcbainc.org//2024-lunar-new-year-parade/",
-        "finalUrl": "https://fcbainc.org/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f2024%2dlunar%2dnew%2dyear%2dparade%2f",
+        "finalUrl": "https://fcbainc.org/2024-lunar-new-year-parade/",
         "title_zh": "2024年农历新年游行",
-        "state": "unverified",
-        "reason": "http_429"
+        "state": "verified",
+        "reason": "matched:lunar,year,parade"
       },
       {
         "id": "live_042",
         "url": "https://fcbainc.org//2019-lunar-new-year-parade/",
-        "finalUrl": "https://fcbainc.org/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f2017%2dlunar%2dnew%2dyear%2dparade%2f",
+        "finalUrl": "https://fcbainc.org/2019-lunar-new-year-parade/",
         "title_zh": "2019年农历新年游行",
-        "state": "unverified",
-        "reason": "http_429"
+        "state": "verified",
+        "reason": "matched:lunar,year,parade"
       },
       {
         "id": "live_043",
@@ -622,50 +622,50 @@
       {
         "id": "live_044",
         "url": "https://fcbainc.org//2017-lunar-new-year-parade/",
-        "finalUrl": "https://fcbainc.org/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f2017%2dlunar%2dnew%2dyear%2dparade%2f",
+        "finalUrl": "https://fcbainc.org/2017-lunar-new-year-parade/",
         "title_zh": "2017 年农历新年游行",
-        "state": "unverified",
-        "reason": "http_429"
+        "state": "verified",
+        "reason": "matched:lunar,year,parade"
       },
       {
         "id": "live_045",
         "url": "https://fcbainc.org//2016-lunar-new-year-parade/",
-        "finalUrl": "https://fcbainc.org/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f2016%2dlunar%2dnew%2dyear%2dparade%2f",
+        "finalUrl": "https://fcbainc.org/2016-lunar-new-year-parade/",
         "title_zh": "2016年农历新年游行",
-        "state": "unverified",
-        "reason": "http_429"
+        "state": "verified",
+        "reason": "matched:lunar,year,parade"
       },
       {
         "id": "live_046",
         "url": "https://fcbainc.org//2014-lunar-new-year-parade/",
-        "finalUrl": "https://fcbainc.org/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f2014%2dlunar%2dnew%2dyear%2dparade%2f",
+        "finalUrl": "https://fcbainc.org/2014-lunar-new-year-parade/",
         "title_zh": "2014 年农历新年游行",
-        "state": "unverified",
-        "reason": "http_429"
+        "state": "verified",
+        "reason": "matched:lunar,year,parade"
       },
       {
         "id": "live_047",
         "url": "https://fcbainc.org//2013-lunar-new-year-parade/",
-        "finalUrl": "https://fcbainc.org/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f2013%2dlunar%2dnew%2dyear%2dparade%2f",
+        "finalUrl": "https://fcbainc.org/2013-lunar-new-year-parade/",
         "title_zh": "2013 年农历新年游行",
-        "state": "unverified",
-        "reason": "http_429"
+        "state": "verified",
+        "reason": "matched:lunar,year,parade"
       },
       {
         "id": "live_048",
         "url": "https://fcbainc.org//2012-lunar-new-year-parade/",
-        "finalUrl": "https://fcbainc.org/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f2011%2dlunar%2dnew%2dyear%2dparade%2f",
+        "finalUrl": "https://fcbainc.org/2012-lunar-new-year-parade/",
         "title_zh": "2012年农历新年游行",
-        "state": "unverified",
-        "reason": "http_429"
+        "state": "verified",
+        "reason": "matched:lunar,year,parade"
       },
       {
         "id": "live_049",
         "url": "https://fcbainc.org//2011-lunar-new-year-parade/",
-        "finalUrl": "https://fcbainc.org/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f2011%2dlunar%2dnew%2dyear%2dparade%2f",
+        "finalUrl": "https://fcbainc.org/2011-lunar-new-year-parade/",
         "title_zh": "2011年农历新年游行",
-        "state": "unverified",
-        "reason": "http_429"
+        "state": "verified",
+        "reason": "matched:lunar,year,parade"
       },
       {
         "id": "live_050",
@@ -849,7 +849,7 @@
         "finalUrl": "https://carsa2012.org/category/%e6%9c%80%e6%96%b0%e4%bf%a1%e6%81%af/",
         "title_zh": "CARSA 最新信息",
         "state": "unverified",
-        "reason": "http_403"
+        "reason": "content_not_confirmed"
       },
       {
         "id": "live_080",
@@ -1080,8 +1080,8 @@
         "url": "https://www.queenslibrary.org/about-us/locations/flushing",
         "finalUrl": "https://www.queenslibrary.org/about-us/locations/flushing",
         "title_zh": "皇后区图书馆法拉盛分馆 — 活动与课程入口",
-        "state": "unverified",
-        "reason": "timeout"
+        "state": "verified",
+        "reason": "matched:queens,public,library,flushing"
       },
       {
         "id": "live_111",
@@ -1121,7 +1121,7 @@
         "finalUrl": "https://www.sapaweb.org/",
         "title_zh": "SAPA 美中药协 — 官网通告与活动",
         "state": "unverified",
-        "reason": "bot_shell_or_block_page"
+        "reason": "content_not_confirmed"
       },
       {
         "id": "live_116",
@@ -1153,7 +1153,7 @@
         "finalUrl": "https://www.aafe.org/",
         "title_zh": "AAFE 亚美权益促进会 — 社区与小企业服务",
         "state": "verified",
-        "reason": "matched:aafe,asian,americans,equality"
+        "reason": "matched:asian,americans,equality"
       },
       {
         "id": "live_120",
@@ -1222,10 +1222,10 @@
       {
         "id": "live_128",
         "url": "https://fcbainc.org/",
-        "finalUrl": "https://fcbainc.org/.captcha/uixahxeiKuezohb1zeivihith3naoGoh?redirect=%2f",
+        "finalUrl": "https://fcbainc.org/",
         "title_zh": "法拉盛华人工商促进会 (FCBA)",
-        "state": "unverified",
-        "reason": "http_429"
+        "state": "verified",
+        "reason": "matched:flushing,chinese,business,association"
       },
       {
         "id": "live_129",
@@ -1257,7 +1257,7 @@
         "finalUrl": "https://carsa2012.org/",
         "title_zh": "CARSA 美国华人餐饮业协会",
         "state": "unverified",
-        "reason": "http_403"
+        "reason": "single_token"
       },
       {
         "id": "live_133",
@@ -1492,15 +1492,33 @@
       },
       {
         "id": "live_011",
-        "url": "https://www.nycgovparks.org/events/2026/12/05/its-my-park-at-moore-homestead-playground",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/05/its-my-park-at-moore-homestead-playground",
-        "title_zh": "It's My Park at Moore Homestead Playground",
+        "url": "https://www.nycgovparks.org/events/2026/12/13/family-art-project-starry-night-sky",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/13/family-art-project-starry-night-sky",
+        "title_zh": "Family Art Project: Starry Night Sky",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
       },
       {
         "id": "live_012",
+        "url": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-cunningham-park",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-cunningham-park",
+        "title_zh": "NYRR Open Run: Cunningham Park",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_013",
+        "url": "https://www.nycgovparks.org/events/2026/12/13/warming-winter-yoga",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/13/warming-winter-yoga",
+        "title_zh": "Warming Winter Yoga",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_014",
         "url": "https://www.nycgovparks.org/events/2026/12/12/family-art-project-starry-night-sky",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/12/family-art-project-starry-night-sky",
         "title_zh": "Family Art Project: Starry Night Sky",
@@ -1509,7 +1527,7 @@
         "candidate": true
       },
       {
-        "id": "live_013",
+        "id": "live_015",
         "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-baisley-pond-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-baisley-pond-park",
         "title_zh": "NYRR Open Run: Baisley Pond Park",
@@ -1518,28 +1536,10 @@
         "candidate": true
       },
       {
-        "id": "live_014",
-        "url": "https://www.nycgovparks.org/events/2026/12/10/dance-fitness-thursdays",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/10/dance-fitness-thursdays",
-        "title_zh": "Dance Fitness Thursdays",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page",
-        "candidate": true
-      },
-      {
-        "id": "live_015",
+        "id": "live_016",
         "url": "https://www.nycgovparks.org/events/2026/12/09/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/09/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
         "title_zh": "Woodlawn Wednesdays: Volunteer Forest Restoration at Van Cortlandt Park",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page",
-        "candidate": true
-      },
-      {
-        "id": "live_016",
-        "url": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-cunningham-park",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/06/nyrr-open-run-cunningham-park",
-        "title_zh": "NYRR Open Run: Cunningham Park",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
