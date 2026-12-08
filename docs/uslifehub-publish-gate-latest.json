@@ -1,22 +1,17 @@
 {
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "timezone": "America/New_York",
   "publish_allowed": true,
   "failures": [],
   "subscribe_errors": [],
   "image_problems": [],
-  "items_kept": 141,
+  "items_kept": 140,
   "public": 110,
   "hidden": [
     {
       "id": "live_009",
       "title_zh": "查看活动 →",
       "end": "2026-11-13"
-    },
-    {
-      "id": "fpt_fairy_20261108",
-      "title_zh": "Forest Park 精灵与地精日",
-      "end": "2026-11-08"
     },
     {
       "id": "fpt_restore_forest_20261113",
@@ -164,7 +159,15 @@
       "end": "2026-11-28"
     }
   ],
-  "deleted_expired": [],
+  "deleted_expired": [
+    {
+      "id": "fpt_fairy_20261108",
+      "title_zh": "Forest Park 精灵与地精日",
+      "url": "https://forestparktrust.org/events/fzfbynz90ppkpp7e029991f4i9t0v4-szzs8",
+      "end": "2026-11-08",
+      "reason": "ended_full_calendar_month"
+    }
+  ],
   "removed_duplicates": [],
   "removed_mismatches": [],
   "removed_invalid": [],
@@ -543,8 +546,8 @@
   ],
   "link_check": {
     "checked": 123,
-    "verified": 48,
-    "unverified": 75,
+    "verified": 47,
+    "unverified": 76,
     "invalid": 0,
     "rows": [
       {
@@ -1185,7 +1188,7 @@
         "finalUrl": "https://www.nycaba.org/",
         "title_zh": "NYCABA 纽约华人银行家协会（专业协会 501c6）",
         "state": "unverified",
-        "reason": "bot_shell_or_block_page"
+        "reason": "content_not_confirmed"
       },
       {
         "id": "live_124",
@@ -1368,8 +1371,8 @@
         "url": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "finalUrl": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "title_zh": "哈佛高中生暑期预科 2027（本校）",
-        "state": "verified",
-        "reason": "matched:harvard,college"
+        "state": "unverified",
+        "reason": "year_conflict"
       },
       {
         "id": "camp_yale_yygs_2027",
