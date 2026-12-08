@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06",
+  "as_of": "2026-12-07",
   "timezone": "America/New_York",
   "publish_allowed": true,
   "failures": [],
@@ -172,122 +172,122 @@
   "skipped_candidates": [
     {
       "url": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
-      "title_zh": "HSE（GED）及大学预备课程",
+      "title_zh": "HSE (GED) and College Prep",
       "reason": "unverified:content_not_confirmed"
     },
     {
       "url": "https://www.kingsborough.edu/ce/hse_courses.html",
-      "title_zh": "高中同等学历考试（HSE/GED）",
+      "title_zh": "High School Equivalency (HSE/GED)",
       "reason": "already_listed"
     },
     {
       "url": "https://www.qcc.cuny.edu/ce/index.html",
-      "title_zh": "继续教育与职业发展",
+      "title_zh": "Continuing Education Workforce Development",
       "reason": "already_listed"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/09/its-my-park-at-seth-low-playground-bealin-square",
-      "title_zh": "我的公园活动：Seth Low Playground/Bealin Square 塞斯·洛游乐场/比林广场",
+      "title_zh": "It's My Park at Seth Low Playground/ Bealin Square",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.kingsborough.edu/ce/esl.html",
-      "title_zh": "英语作为第二语言（ESL）",
+      "title_zh": "English as a Second Language (ESL)",
       "reason": "already_listed"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/10/nyrr-open-run-flushing-meadows-corona-park",
-      "title_zh": "NYRR Open Run：Flushing Meadows Corona Park 法拉盛梅多斯科罗娜公园",
+      "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/12/clean-up-and-planting-at-highland-park",
-      "title_zh": "Highland Park 高地公园清理及球茎种植活动",
+      "title_zh": "Clean Up and Bulb Planting at Highland Park",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/12/show-joyce-kilmer-park-your-love-volunteer-stewardship-event",
-      "title_zh": "乔伊斯·基尔默公园志愿者守护活动",
+      "title_zh": "Show Joyce Kilmer Park Your Love Volunteer Stewardship Event!",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/11/total-body-fitness",
-      "title_zh": "全身健身课程",
-      "reason": "title_short"
+      "title_zh": "Total Body Fitness",
+      "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/14/arts-culture-fun-be-bold-ballet-programming",
-      "title_zh": "艺术、文化与乐趣：BE BOLD 芭蕾舞项目",
+      "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
-      "title_zh": "艺术、文化与乐趣：BE BOLD 芭蕾舞项目",
-      "reason": "unverified:bot_shell_or_block_page"
-    },
-    {
-      "url": "https://www.nycgovparks.org/events/2026/12/07/arts-culture-fun-be-bold-ballet-programming",
-      "title_zh": "艺术、文化与乐趣：BE BOLD 芭蕾舞项目",
+      "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/13/family-art-project-starry-night-sky",
-      "title_zh": "家庭艺术项目：星空之夜",
+      "title_zh": "Family Art Project: Starry Night Sky",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-cunningham-park",
-      "title_zh": "NYRR Open Run：Cunningham Park 康宁汉姆公园",
+      "title_zh": "NYRR Open Run: Cunningham Park",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/13/warming-winter-yoga",
-      "title_zh": "暖冬瑜伽",
-      "reason": "title_short"
+      "title_zh": "Warming Winter Yoga",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/2026/12/12/family-art-project-starry-night-sky",
+      "title_zh": "Family Art Project: Starry Night Sky",
+      "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-baisley-pond-park",
-      "title_zh": "NYRR Open Run：Baisley Pond Park 贝斯利池塘公园",
+      "title_zh": "NYRR Open Run: Baisley Pond Park",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
       "url": "https://www.qcc.cuny.edu/ce/programs/community-english-as-a-second-language.html",
-      "title_zh": "社区英语作为第二语言课程",
+      "title_zh": "Community English as a second language",
       "reason": "already_listed"
     },
     {
       "url": "https://www.bmcc.cuny.edu/ce/contact/",
-      "title_zh": "继续教育与职业发展中心",
+      "title_zh": "Center for Continuing Education Workforce Development",
       "reason": "already_listed"
     },
     {
       "url": "https://www.careausa.com/event/33rd-anniversary-gala",
-      "title_zh": "33周年庆典晚会",
+      "title_zh": "33rd Anniversary Gala",
       "reason": "not_a_future_dated_session"
     },
     {
       "url": "https://www.cmpny.org/news/events/classes/2026/8/4/summer-fun-amp-fall-registration-at-cmp-chinese-school",
-      "title_zh": "CMP 中文学校：秋季招生开始！",
+      "title_zh": "CMP Chinese School: Fall Registration is Open!",
       "reason": "already_listed"
     },
     {
       "url": "https://fcbainc.org//2024-lunar-new-year-parade/",
-      "title_zh": "2024年农历新年游行",
+      "title_zh": "2024 Lunar New Year Parade",
       "reason": "already_listed"
     },
     {
       "url": "https://fcbainc.org//2019-lunar-new-year-parade/",
-      "title_zh": "2019年农历新年游行",
+      "title_zh": "2019 Lunar New Year Parade",
       "reason": "already_listed"
     },
     {
       "url": "https://fcbainc.org//2017-lunar-new-year-parade/",
-      "title_zh": "2017年农历新年游行",
+      "title_zh": "2017 Lunar New Year Parade",
       "reason": "already_listed"
     },
     {
       "url": "https://fcbainc.org//2016-lunar-new-year-parade/",
-      "title_zh": "2016年农历新年游行",
+      "title_zh": "2016 Lunar New Year Parade",
       "reason": "already_listed"
     },
     {
@@ -297,67 +297,67 @@
     },
     {
       "url": "https://www.eventbrite.com/d/ny--flushing/chinese--events/",
-      "title_zh": "Eventbrite — 法拉盛华人活动",
+      "title_zh": "Eventbrite — Flushing Chinese events",
       "reason": "already_listed"
     },
     {
       "url": "https://www.cmpny.org/news/events/classes/join-us-for-cmps-2026-gala-peak-potentials-careers-in-sports-athletics",
-      "title_zh": "了解更多并参与其中",
+      "title_zh": "Learn More & Get Involved",
       "reason": "already_listed"
     },
     {
       "url": "https://www.careausa.com/event/linkedin-training-carea",
-      "title_zh": "CAREA 会员领英培训",
+      "title_zh": "LinkedIn Training for CAREA Members",
       "reason": "not_a_future_dated_session"
     },
     {
       "url": "https://www.eventbrite.com/d/ny--new-york/chinese-community--events/",
-      "title_zh": "Eventbrite — 纽约华人社区活动",
+      "title_zh": "Eventbrite — NYC Chinese community events",
       "reason": "already_listed"
     },
     {
       "url": "https://www.sapaweb.org/2026annualprogramsandevent",
-      "title_zh": "SAPA 2026年度项目与活动",
+      "title_zh": "SAPA 2026 Annual Programs & Events",
       "reason": "already_listed"
     },
     {
       "url": "https://www.cmpny.org/news/events/classes/2026/11/2/workshop-on-nys-careers-on-128",
-      "title_zh": "12月8日免费讲座：纽约州职业发展！",
+      "title_zh": "FREE Workshop on 12/8: Careers with NYS!",
       "reason": "not_a_future_dated_session"
     },
     {
       "url": "https://www.nyc.gov/site/immigrants/about/press-releases/moia-launches-immigrant-legal-services-community-support-network-20250722.page",
-      "title_zh": "宣布市政移民法律服务及社区支持网络",
+      "title_zh": "Announcing municipal immigrant legal services and community support network",
       "reason": "already_listed"
     },
     {
       "url": "https://www.cmpny.org/news/events/classes/2026/8/7/kids-art-contest-2026-calling-all-young-artists",
-      "title_zh": "2026儿童艺术比赛：召集所有年轻艺术家！",
+      "title_zh": "Kids Art Contest 2026: Calling All Young Artists!",
       "reason": "already_listed"
     },
     {
       "url": "https://www.nyc.gov/site/hra/help/ma-delinking.page",
-      "title_zh": "医疗补助脱钩政策",
+      "title_zh": "Medicaid Delinking",
       "reason": "not_a_future_dated_session"
     },
     {
       "url": "https://www.nyc.gov/assets/hra/downloads/pdf/services/health/MA-Delink-Oct-FAQ.pdf",
-      "title_zh": "了解更多并查看医疗补助变更常见问题解答",
+      "title_zh": "Learn more and see what steps to take next in our Medicaid Changes FAQ",
       "reason": "not_a_future_dated_session"
     },
     {
       "url": "https://www.nyc.gov/site/hra/help/i-need-help.page",
-      "title_zh": "SNAP 与 CA",
+      "title_zh": "SNAP & CA",
       "reason": "already_listed"
     },
     {
       "url": "https://www.nyc.gov/site/hra/help/homelessness-prevention.page",
-      "title_zh": "住房及预防服务",
+      "title_zh": "Housing & Prevention Services",
       "reason": "already_listed"
     },
     {
       "url": "https://www.nyc.gov/site/hra/help/other-services.page",
-      "title_zh": "其他福利与服务",
+      "title_zh": "Other Benefits & Services",
       "reason": "already_listed"
     },
     {
@@ -542,9 +542,9 @@
     }
   ],
   "link_check": {
-    "checked": 121,
-    "verified": 45,
-    "unverified": 76,
+    "checked": 123,
+    "verified": 48,
+    "unverified": 75,
     "invalid": 0,
     "rows": [
       {
@@ -592,8 +592,8 @@
         "url": "https://www.cmpny.org/news/events/classes/category/SYEP",
         "finalUrl": "https://www.cmpny.org/news/events/classes/category/SYEP",
         "title_zh": "2026 年夏季青少年就业计划（SYEP）现已开放申请！（截止日期为3月13日）",
-        "state": "unverified",
-        "reason": "single_token"
+        "state": "verified",
+        "reason": "matched:syep,open"
       },
       {
         "id": "live_040",
@@ -1080,8 +1080,8 @@
         "url": "https://www.queenslibrary.org/about-us/locations/flushing",
         "finalUrl": "https://www.queenslibrary.org/about-us/locations/flushing",
         "title_zh": "皇后区图书馆法拉盛分馆 — 活动与课程入口",
-        "state": "unverified",
-        "reason": "timeout"
+        "state": "verified",
+        "reason": "matched:queens,public,library,flushing"
       },
       {
         "id": "live_111",
@@ -1121,7 +1121,7 @@
         "finalUrl": "https://www.sapaweb.org/",
         "title_zh": "SAPA 美中药协 — 官网通告与活动",
         "state": "unverified",
-        "reason": "content_not_confirmed"
+        "reason": "bot_shell_or_block_page"
       },
       {
         "id": "live_116",
@@ -1129,7 +1129,7 @@
         "finalUrl": "https://www.cmpny.org/cmp-career-development",
         "title_zh": "CMP 唐人街人力中心 — 职业培训（501c3）",
         "state": "verified",
-        "reason": "matched:chinatown,manpower,career,development"
+        "reason": "matched:career,development"
       },
       {
         "id": "live_117",
@@ -1368,8 +1368,8 @@
         "url": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "finalUrl": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "title_zh": "哈佛高中生暑期预科 2027（本校）",
-        "state": "unverified",
-        "reason": "year_conflict"
+        "state": "verified",
+        "reason": "matched:harvard,college"
       },
       {
         "id": "camp_yale_yygs_2027",
@@ -1431,7 +1431,7 @@
         "id": "live_001",
         "url": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
         "finalUrl": "https://www.bmcc.cuny.edu/ce/hse-ged-and-esol-programs/",
-        "title_zh": "HSE（GED）及大学预备课程",
+        "title_zh": "HSE (GED) and College Prep",
         "state": "unverified",
         "reason": "content_not_confirmed",
         "candidate": true
@@ -1440,7 +1440,7 @@
         "id": "live_004",
         "url": "https://www.nycgovparks.org/events/2026/12/09/its-my-park-at-seth-low-playground-bealin-square",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/09/its-my-park-at-seth-low-playground-bealin-square",
-        "title_zh": "我的公园活动：Seth Low Playground/Bealin Square 塞斯·洛游乐场/比林广场",
+        "title_zh": "It's My Park at Seth Low Playground/ Bealin Square",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
@@ -1449,7 +1449,7 @@
         "id": "live_006",
         "url": "https://www.nycgovparks.org/events/2026/12/10/nyrr-open-run-flushing-meadows-corona-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/10/nyrr-open-run-flushing-meadows-corona-park",
-        "title_zh": "NYRR Open Run：Flushing Meadows Corona Park 法拉盛梅多斯科罗娜公园",
+        "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
@@ -1458,7 +1458,7 @@
         "id": "live_007",
         "url": "https://www.nycgovparks.org/events/2026/12/12/clean-up-and-planting-at-highland-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/12/clean-up-and-planting-at-highland-park",
-        "title_zh": "Highland Park 高地公园清理及球茎种植活动",
+        "title_zh": "Clean Up and Bulb Planting at Highland Park",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
@@ -1467,7 +1467,16 @@
         "id": "live_008",
         "url": "https://www.nycgovparks.org/events/2026/12/12/show-joyce-kilmer-park-your-love-volunteer-stewardship-event",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/12/show-joyce-kilmer-park-your-love-volunteer-stewardship-event",
-        "title_zh": "乔伊斯·基尔默公园志愿者守护活动",
+        "title_zh": "Show Joyce Kilmer Park Your Love Volunteer Stewardship Event!",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_009",
+        "url": "https://www.nycgovparks.org/events/2026/12/11/total-body-fitness",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/11/total-body-fitness",
+        "title_zh": "Total Body Fitness",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
@@ -1476,7 +1485,7 @@
         "id": "live_010",
         "url": "https://www.nycgovparks.org/events/2026/12/14/arts-culture-fun-be-bold-ballet-programming",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/14/arts-culture-fun-be-bold-ballet-programming",
-        "title_zh": "艺术、文化与乐趣：BE BOLD 芭蕾舞项目",
+        "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
@@ -1485,34 +1494,43 @@
         "id": "live_011",
         "url": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
-        "title_zh": "艺术、文化与乐趣：BE BOLD 芭蕾舞项目",
+        "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
       },
       {
         "id": "live_012",
-        "url": "https://www.nycgovparks.org/events/2026/12/07/arts-culture-fun-be-bold-ballet-programming",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/07/arts-culture-fun-be-bold-ballet-programming",
-        "title_zh": "艺术、文化与乐趣：BE BOLD 芭蕾舞项目",
+        "url": "https://www.nycgovparks.org/events/2026/12/13/family-art-project-starry-night-sky",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/13/family-art-project-starry-night-sky",
+        "title_zh": "Family Art Project: Starry Night Sky",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
       },
       {
         "id": "live_013",
-        "url": "https://www.nycgovparks.org/events/2026/12/13/family-art-project-starry-night-sky",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/13/family-art-project-starry-night-sky",
-        "title_zh": "家庭艺术项目：星空之夜",
+        "url": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-cunningham-park",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-cunningham-park",
+        "title_zh": "NYRR Open Run: Cunningham Park",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
       },
       {
         "id": "live_014",
-        "url": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-cunningham-park",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-cunningham-park",
-        "title_zh": "NYRR Open Run：Cunningham Park 康宁汉姆公园",
+        "url": "https://www.nycgovparks.org/events/2026/12/13/warming-winter-yoga",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/13/warming-winter-yoga",
+        "title_zh": "Warming Winter Yoga",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_015",
+        "url": "https://www.nycgovparks.org/events/2026/12/12/family-art-project-starry-night-sky",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/12/family-art-project-starry-night-sky",
+        "title_zh": "Family Art Project: Starry Night Sky",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
@@ -1521,7 +1539,7 @@
         "id": "live_016",
         "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-baisley-pond-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-baisley-pond-park",
-        "title_zh": "NYRR Open Run：Baisley Pond Park 贝斯利池塘公园",
+        "title_zh": "NYRR Open Run: Baisley Pond Park",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
