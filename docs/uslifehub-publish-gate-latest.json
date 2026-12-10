@@ -1,12 +1,12 @@
 {
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "timezone": "America/New_York",
   "publish_allowed": true,
   "failures": [],
   "subscribe_errors": [],
   "image_problems": [],
-  "items_kept": 140,
-  "public": 110,
+  "items_kept": 138,
+  "public": 108,
   "hidden": [
     {
       "id": "live_009",
@@ -159,18 +159,27 @@
       "end": "2026-11-28"
     }
   ],
-  "deleted_expired": [
-    {
-      "id": "fpt_fairy_20261108",
-      "title_zh": "Forest Park 精灵与地精日",
-      "url": "https://forestparktrust.org/events/fzfbynz90ppkpp7e029991f4i9t0v4-szzs8",
-      "end": "2026-11-08",
-      "reason": "ended_full_calendar_month"
-    }
-  ],
+  "deleted_expired": [],
   "removed_duplicates": [],
   "removed_mismatches": [],
-  "removed_invalid": [],
+  "removed_invalid": [
+    {
+      "id": "live_050",
+      "url": "https://www.areaa.org/membership-registration",
+      "finalUrl": "https://www.areaa.org/membership-registration",
+      "title_zh": "今天加入AREAA New York East！",
+      "state": "invalid",
+      "reason": "error_page"
+    },
+    {
+      "id": "live_125",
+      "url": "https://www.areaa.org/newyorkeast",
+      "finalUrl": "https://www.areaa.org/newyorkeast",
+      "title_zh": "AREAA 亚裔地产协会 · 纽约东区分会",
+      "state": "invalid",
+      "reason": "error_page"
+    }
+  ],
   "added_candidates": [],
   "skipped_candidates": [
     {
@@ -189,17 +198,17 @@
       "reason": "already_listed"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/09/its-my-park-at-seth-low-playground-bealin-square",
-      "title_zh": "It's My Park at Seth Low Playground/ Bealin Square",
-      "reason": "unverified:bot_shell_or_block_page"
-    },
-    {
       "url": "https://www.kingsborough.edu/ce/esl.html",
       "title_zh": "English as a Second Language (ESL)",
       "reason": "already_listed"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/10/nyrr-open-run-flushing-meadows-corona-park",
+      "url": "https://www.nycgovparks.org/events/2026/12/17/zumba-year-end-celebration-of-2026-with-sandra",
+      "title_zh": "Zumba: Year End Celebration of 2026 with Sandra",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/2026/12/17/nyrr-open-run-flushing-meadows-corona-park",
       "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
       "reason": "unverified:bot_shell_or_block_page"
     },
@@ -219,13 +228,23 @@
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
+      "url": "https://www.nycgovparks.org/events/2026/12/16/arts-culture-fun-be-bold-ballet-programming",
+      "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
       "url": "https://www.nycgovparks.org/events/2026/12/14/arts-culture-fun-be-bold-ballet-programming",
       "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
-      "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
+      "url": "https://www.nycgovparks.org/events/2026/12/17/dance-fitness-thursdays",
+      "title_zh": "Dance Fitness Thursdays",
+      "reason": "unverified:bot_shell_or_block_page"
+    },
+    {
+      "url": "https://www.nycgovparks.org/events/2026/12/16/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
+      "title_zh": "Woodlawn Wednesdays: Volunteer Forest Restoration at Van Cortlandt Park",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
@@ -239,18 +258,8 @@
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
-      "url": "https://www.nycgovparks.org/events/2026/12/13/warming-winter-yoga",
-      "title_zh": "Warming Winter Yoga",
-      "reason": "unverified:bot_shell_or_block_page"
-    },
-    {
       "url": "https://www.nycgovparks.org/events/2026/12/12/family-art-project-starry-night-sky",
       "title_zh": "Family Art Project: Starry Night Sky",
-      "reason": "unverified:bot_shell_or_block_page"
-    },
-    {
-      "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-baisley-pond-park",
-      "title_zh": "NYRR Open Run: Baisley Pond Park",
       "reason": "unverified:bot_shell_or_block_page"
     },
     {
@@ -486,7 +495,7 @@
     {
       "url": "https://www.areaa.org/newyorkeast",
       "title_zh": "AREAA 亚裔地产协会 · 纽约东区分会",
-      "reason": "already_listed"
+      "reason": "not_a_future_dated_session"
     },
     {
       "url": "https://cccofny.wordpress.com/",
@@ -547,8 +556,8 @@
   "link_check": {
     "checked": 123,
     "verified": 47,
-    "unverified": 76,
-    "invalid": 0,
+    "unverified": 74,
+    "invalid": 2,
     "rows": [
       {
         "id": "live_034",
@@ -580,7 +589,7 @@
         "finalUrl": "https://www.sapaweb.org/2026-annual-conference",
         "title_zh": "SAPA 2026年年会",
         "state": "unverified",
-        "reason": "bot_shell_or_block_page"
+        "reason": "content_not_confirmed"
       },
       {
         "id": "live_038",
@@ -675,8 +684,8 @@
         "url": "https://www.areaa.org/membership-registration",
         "finalUrl": "https://www.areaa.org/membership-registration",
         "title_zh": "今天加入AREAA New York East！",
-        "state": "unverified",
-        "reason": "http_202"
+        "state": "invalid",
+        "reason": "error_page"
       },
       {
         "id": "live_051",
@@ -716,7 +725,7 @@
         "finalUrl": "https://www.sapaweb.org/2026annualprogramsandevent",
         "title_zh": "SAPA 2026 年度项目与活动",
         "state": "unverified",
-        "reason": "bot_shell_or_block_page"
+        "reason": "content_not_confirmed"
       },
       {
         "id": "live_057",
@@ -1124,7 +1133,7 @@
         "finalUrl": "https://www.sapaweb.org/",
         "title_zh": "SAPA 美中药协 — 官网通告与活动",
         "state": "unverified",
-        "reason": "bot_shell_or_block_page"
+        "reason": "content_not_confirmed"
       },
       {
         "id": "live_116",
@@ -1132,7 +1141,7 @@
         "finalUrl": "https://www.cmpny.org/cmp-career-development",
         "title_zh": "CMP 唐人街人力中心 — 职业培训（501c3）",
         "state": "verified",
-        "reason": "matched:career,development"
+        "reason": "matched:chinatown,manpower,career,development"
       },
       {
         "id": "live_117",
@@ -1203,8 +1212,8 @@
         "url": "https://www.areaa.org/newyorkeast",
         "finalUrl": "https://www.areaa.org/newyorkeast",
         "title_zh": "AREAA 亚裔地产协会 · 纽约东区分会",
-        "state": "verified",
-        "reason": "matched:areaa,east,chapter"
+        "state": "invalid",
+        "reason": "error_page"
       },
       {
         "id": "live_126",
@@ -1260,7 +1269,7 @@
         "finalUrl": "https://carsa2012.org/",
         "title_zh": "CARSA 美国华人餐饮业协会",
         "state": "unverified",
-        "reason": "single_token"
+        "reason": "content_not_confirmed"
       },
       {
         "id": "live_133",
@@ -1371,8 +1380,8 @@
         "url": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "finalUrl": "https://summer.harvard.edu/high-school-programs/pre-college-program/",
         "title_zh": "哈佛高中生暑期预科 2027（本校）",
-        "state": "unverified",
-        "reason": "year_conflict"
+        "state": "verified",
+        "reason": "matched:harvard,college"
       },
       {
         "id": "camp_yale_yygs_2027",
@@ -1440,18 +1449,18 @@
         "candidate": true
       },
       {
-        "id": "live_004",
-        "url": "https://www.nycgovparks.org/events/2026/12/09/its-my-park-at-seth-low-playground-bealin-square",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/09/its-my-park-at-seth-low-playground-bealin-square",
-        "title_zh": "It's My Park at Seth Low Playground/ Bealin Square",
+        "id": "live_005",
+        "url": "https://www.nycgovparks.org/events/2026/12/17/zumba-year-end-celebration-of-2026-with-sandra",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/17/zumba-year-end-celebration-of-2026-with-sandra",
+        "title_zh": "Zumba: Year End Celebration of 2026 with Sandra",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
       },
       {
         "id": "live_006",
-        "url": "https://www.nycgovparks.org/events/2026/12/10/nyrr-open-run-flushing-meadows-corona-park",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/10/nyrr-open-run-flushing-meadows-corona-park",
+        "url": "https://www.nycgovparks.org/events/2026/12/17/nyrr-open-run-flushing-meadows-corona-park",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/17/nyrr-open-run-flushing-meadows-corona-park",
         "title_zh": "NYRR Open Run: Flushing Meadows Corona Park",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
@@ -1486,6 +1495,15 @@
       },
       {
         "id": "live_010",
+        "url": "https://www.nycgovparks.org/events/2026/12/16/arts-culture-fun-be-bold-ballet-programming",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/16/arts-culture-fun-be-bold-ballet-programming",
+        "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_011",
         "url": "https://www.nycgovparks.org/events/2026/12/14/arts-culture-fun-be-bold-ballet-programming",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/14/arts-culture-fun-be-bold-ballet-programming",
         "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
@@ -1494,16 +1512,25 @@
         "candidate": true
       },
       {
-        "id": "live_011",
-        "url": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/09/arts-culture-fun-be-bold-ballet-programming",
-        "title_zh": "Arts, Culture & Fun: BE BOLD - Ballet Programming",
+        "id": "live_012",
+        "url": "https://www.nycgovparks.org/events/2026/12/17/dance-fitness-thursdays",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/17/dance-fitness-thursdays",
+        "title_zh": "Dance Fitness Thursdays",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
       },
       {
-        "id": "live_012",
+        "id": "live_013",
+        "url": "https://www.nycgovparks.org/events/2026/12/16/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
+        "finalUrl": "https://www.nycgovparks.org/events/2026/12/16/woodlawn-wednesdays-volunteer-forest-restoration-at-van-cortlandt-park",
+        "title_zh": "Woodlawn Wednesdays: Volunteer Forest Restoration at Van Cortlandt Park",
+        "state": "unverified",
+        "reason": "bot_shell_or_block_page",
+        "candidate": true
+      },
+      {
+        "id": "live_014",
         "url": "https://www.nycgovparks.org/events/2026/12/13/family-art-project-starry-night-sky",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/13/family-art-project-starry-night-sky",
         "title_zh": "Family Art Project: Starry Night Sky",
@@ -1512,7 +1539,7 @@
         "candidate": true
       },
       {
-        "id": "live_013",
+        "id": "live_015",
         "url": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-cunningham-park",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/13/nyrr-open-run-cunningham-park",
         "title_zh": "NYRR Open Run: Cunningham Park",
@@ -1521,28 +1548,10 @@
         "candidate": true
       },
       {
-        "id": "live_014",
-        "url": "https://www.nycgovparks.org/events/2026/12/13/warming-winter-yoga",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/13/warming-winter-yoga",
-        "title_zh": "Warming Winter Yoga",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page",
-        "candidate": true
-      },
-      {
-        "id": "live_015",
+        "id": "live_016",
         "url": "https://www.nycgovparks.org/events/2026/12/12/family-art-project-starry-night-sky",
         "finalUrl": "https://www.nycgovparks.org/events/2026/12/12/family-art-project-starry-night-sky",
         "title_zh": "Family Art Project: Starry Night Sky",
-        "state": "unverified",
-        "reason": "bot_shell_or_block_page",
-        "candidate": true
-      },
-      {
-        "id": "live_016",
-        "url": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-baisley-pond-park",
-        "finalUrl": "https://www.nycgovparks.org/events/2026/12/12/nyrr-open-run-baisley-pond-park",
-        "title_zh": "NYRR Open Run: Baisley Pond Park",
         "state": "unverified",
         "reason": "bot_shell_or_block_page",
         "candidate": true
